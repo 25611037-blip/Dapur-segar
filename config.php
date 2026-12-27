@@ -8,7 +8,7 @@ define('APPS_SCRIPT_READ_URL', getenv('APPS_SCRIPT_READ_URL') ?: APPS_SCRIPT_URL
 // Jika kosong, gunakan ADMIN_DEFAULT_PASS untuk uji coba lokal.
 define('ADMIN_USER', getenv('ADMIN_USER') ?: 'admin');
 define('ADMIN_PASS_HASH', getenv('ADMIN_PASS_HASH') ?: '');
-define('ADMIN_DEFAULT_PASS', getenv('ADMIN_DEFAULT_PASS') ?: 'dapursegar123');
+define('ADMIN_DEFAULT_PASS', getenv('ADMIN_DEFAULT_PASS') ?: 'admin');
 
 function dapur_verify_admin_password(string $password): bool {
     if (ADMIN_PASS_HASH !== '') {
