@@ -1,0 +1,7 @@
+{
+  "name": "dapur-segar/responsi2",
+  "description": "Aplikasi web Dapur Segar berbasis PHP dengan integrasi Google Apps Script dan panel admin",
+  "require": {
+    "php": "^8.1"
+  }
+}
